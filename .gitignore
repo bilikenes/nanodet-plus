@@ -1,0 +1,35 @@
+# Python byte-compiled / optimized files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints
+
+# IDE / Editor files
+.vscode/
+.idea/
+
+# Environment & Config files
+.env
+.env.local
+
+# Logs and temp files
+*.log
+*.tmp
+
+# OS specific files
+Thumbs.db
+[Dd]esktop.ini
+.DS_Store
+
+# Note: 'models/' folder is explicitly kept tracked so it can be pushed to GitHub
